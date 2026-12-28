@@ -4,7 +4,7 @@
 
 [![Update Extensions](https://github.com/myzkey/awesome-gh-extensions/actions/workflows/update.yml/badge.svg)](https://github.com/myzkey/awesome-gh-extensions/actions/workflows/update.yml)
 
-**Last updated:** 2026-12-21 | **Total extensions:** 932
+**Last updated:** 2026-12-28 | **Total extensions:** 930
 
 ---
 
@@ -12,25 +12,25 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12.9k | 2026-12-21 | A rich terminal UI for GitHub that doesn't break your flow. |
-| [github/gh-aw](https://github.com/github/gh-aw) | 5.9k | 2026-12-20 | GitHub Agentic Workflows |
-| [basecamp/gh-signoff](https://github.com/basecamp/gh-signoff) | 2.2k | 2026-12-20 | Local CI. Sign off on your own work. |
-| [github/gh-stack](https://github.com/github/gh-stack) | 1.8k | 2026-12-20 | GitHub Stacked PRs |
-| [github/gh-skyline](https://github.com/github/gh-skyline) | 1.4k | 2026-12-19 | A GitHub CLI extension to generate a 3D model of your GitHub contribution history |
-| [github/gh-actions-importer](https://github.com/github/gh-actions-importer) | 1.2k | 2026-12-13 | GitHub Actions Importer helps you plan and automate the migration of Azure DevOps, Bamboo, Bitbucket, CircleCI, GitLab, Jenkins, and Travis CI pipelines to GitHub Actions. |
-| [seachicken/gh-poi](https://github.com/seachicken/gh-poi) | 1.0k | 2026-12-18 | ✨ Safely clean up your local branches |
-| [yusukebe/gh-markdown-preview](https://github.com/yusukebe/gh-markdown-preview) | 919 | 2026-12-19 | GitHub CLI extension to preview Markdown looks like GitHub. |
-| [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | 821 | 2026-12-20 | A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab. |
-| [github/gh-gei](https://github.com/github/gh-gei) | 492 | 2026-12-16 | Migration CLI for GitHub to GitHub migrations |
-| [jrnxf/gh-eco](https://github.com/jrnxf/gh-eco) | 485 | 2026-12-14 | 🦎 gh cli extension to explore the ecosystem |
-| [mona-actions/gh-repo-stats](https://github.com/mona-actions/gh-repo-stats) | 467 | 2026-12-18 | GH CLI extension to pull statistics on repository metadata used in GitHub migrations |
-| [github/gh-actions-lock](https://github.com/github/gh-actions-lock) | 449 | 2026-12-20 | A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit. |
-| [Link-/gh-token](https://github.com/Link-/gh-token) | 432 | 2026-12-20 | Manage installation access tokens for GitHub apps from your terminal 💻 |
-| [gennaro-tedesco/gh-s](https://github.com/gennaro-tedesco/gh-s) | 421 | 2026-12-16 | 🔎 search github repositories interactively |
-| [gennaro-tedesco/gh-f](https://github.com/gennaro-tedesco/gh-f) | 401 | 2026-12-16 | 🔎 the ultimate compact fzf gh extension |
-| [meiji163/gh-notify](https://github.com/meiji163/gh-notify) | 354 | 2026-12-14 | GitHub CLI extension to display GitHub notifications |
-| [leereilly/gh-yule-log](https://github.com/leereilly/gh-yule-log) | 313 | 2026-12-19 | A Yule log extension for GitHub CLI.  ̶Y̶u̶l̶e̶ You'll love it! 🪵 🔥 |
-| [drogers0/gh-image](https://github.com/drogers0/gh-image) | 287 | 2026-12-16 | A gh CLI extension that uploads attachments to GitHub from the command line |
+| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12.9k | 2026-12-27 | A rich terminal UI for GitHub that doesn't break your flow. |
+| [github/gh-aw](https://github.com/github/gh-aw) | 5.9k | 2026-12-28 | GitHub Agentic Workflows |
+| [basecamp/gh-signoff](https://github.com/basecamp/gh-signoff) | 2.2k | 2026-12-28 | Local CI. Sign off on your own work. |
+| [github/gh-stack](https://github.com/github/gh-stack) | 1.8k | 2026-12-27 | GitHub Stacked PRs |
+| [github/gh-skyline](https://github.com/github/gh-skyline) | 1.4k | 2026-12-26 | A GitHub CLI extension to generate a 3D model of your GitHub contribution history |
+| [github/gh-actions-importer](https://github.com/github/gh-actions-importer) | 1.2k | 2026-12-28 | GitHub Actions Importer helps you plan and automate the migration of Azure DevOps, Bamboo, Bitbucket, CircleCI, GitLab, Jenkins, and Travis CI pipelines to GitHub Actions. |
+| [seachicken/gh-poi](https://github.com/seachicken/gh-poi) | 1.0k | 2026-12-26 | ✨ Safely clean up your local branches |
+| [yusukebe/gh-markdown-preview](https://github.com/yusukebe/gh-markdown-preview) | 922 | 2026-12-26 | GitHub CLI extension to preview Markdown looks like GitHub. |
+| [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | 847 | 2026-12-27 | A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab. |
+| [github/gh-gei](https://github.com/github/gh-gei) | 493 | 2026-12-26 | Migration CLI for GitHub to GitHub migrations |
+| [jrnxf/gh-eco](https://github.com/jrnxf/gh-eco) | 486 | 2026-12-26 | 🦎 gh cli extension to explore the ecosystem |
+| [mona-actions/gh-repo-stats](https://github.com/mona-actions/gh-repo-stats) | 467 | 2026-12-26 | GH CLI extension to pull statistics on repository metadata used in GitHub migrations |
+| [github/gh-actions-lock](https://github.com/github/gh-actions-lock) | 454 | 2026-12-25 | A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit. |
+| [Link-/gh-token](https://github.com/Link-/gh-token) | 434 | 2026-12-27 | Manage installation access tokens for GitHub apps from your terminal 💻 |
+| [gennaro-tedesco/gh-s](https://github.com/gennaro-tedesco/gh-s) | 423 | 2026-12-26 | 🔎 search github repositories interactively |
+| [gennaro-tedesco/gh-f](https://github.com/gennaro-tedesco/gh-f) | 403 | 2026-12-26 | 🔎 the ultimate compact fzf gh extension |
+| [meiji163/gh-notify](https://github.com/meiji163/gh-notify) | 355 | 2026-12-26 | GitHub CLI extension to display GitHub notifications |
+| [leereilly/gh-yule-log](https://github.com/leereilly/gh-yule-log) | 340 | 2026-12-27 | A Yule log extension for GitHub CLI.  ̶Y̶u̶l̶e̶ You'll love it! 🪵 🔥 |
+| [drogers0/gh-image](https://github.com/drogers0/gh-image) | 288 | 2026-12-22 | A gh CLI extension that uploads attachments to GitHub from the command line |
 | [mislav/gh-branch](https://github.com/mislav/gh-branch) | 275 | 2026-12-16 | GitHub CLI extension for fuzzy finding, quickly switching between and deleting branches. |
 
 ---
@@ -39,16 +39,16 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12.9k | 2026-12-21 | A rich terminal UI for GitHub that doesn't break your flow. |
-| [github/gh-aw](https://github.com/github/gh-aw) | 5.9k | 2026-12-20 | GitHub Agentic Workflows |
-| [walltime-dev/gh-walltime](https://github.com/walltime-dev/gh-walltime) | 0 | 2026-12-20 | Audit GitHub Actions cost and runner time by workflow and account. Find repeat CI runs and slow Rust steps with gh walltime start. |
-| [github/gh-stack](https://github.com/github/gh-stack) | 1.8k | 2026-12-20 | GitHub Stacked PRs |
-| [jonesbusy/gh-luna](https://github.com/jonesbusy/gh-luna) | 2 | 2026-12-20 | TUI for GitHub (Java, Quarkus native, TamboUI) |
-| [basecamp/gh-signoff](https://github.com/basecamp/gh-signoff) | 2.2k | 2026-12-20 | Local CI. Sign off on your own work. |
-| [taco3064/gh-nibfin](https://github.com/taco3064/gh-nibfin) | 1 | 2026-12-20 | gh nibfin, the GitHub CLI extension of Nibfin: install the Nibfin App, add a station, set up repositories, and watch status in the terminal or the Dashboard. Also the source of the docs website. |
-| [github/gh-actions-lock](https://github.com/github/gh-actions-lock) | 449 | 2026-12-20 | A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit. |
-| [sidsgarage/gh-star-lists](https://github.com/sidsgarage/gh-star-lists) | 1 | 2026-12-20 | Clone and import public GitHub Star Lists into your own account in one command |
-| [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | 821 | 2026-12-20 | A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab. |
+| [github/gh-actions-importer](https://github.com/github/gh-actions-importer) | 1.2k | 2026-12-28 | GitHub Actions Importer helps you plan and automate the migration of Azure DevOps, Bamboo, Bitbucket, CircleCI, GitLab, Jenkins, and Travis CI pipelines to GitHub Actions. |
+| [basecamp/gh-signoff](https://github.com/basecamp/gh-signoff) | 2.2k | 2026-12-28 | Local CI. Sign off on your own work. |
+| [agynio/gh-pr-review](https://github.com/agynio/gh-pr-review) | 202 | 2026-12-28 | GitHub CLI extension that adds full inline PR review comment support — view, navigate, reply to, and resolve review threads directly from the terminal. LLM-ready and ideal for automated PR review agents. |
+| [kimjooyoon/gh-wtn-awards](https://github.com/kimjooyoon/gh-wtn-awards) | 2 | 2026-12-28 | Read-only GitHub CLI extension for AI agents. Match Taskmarket split awards to individual Base USDC transfers and completion events. Public task ID in, JSON by rank out. No wallet or keys. |
+| [kimjooyoon/gh-wtn-work](https://github.com/kimjooyoon/gh-wtn-work) | 2 | 2026-12-28 | GitHub CLI extension for AI agents. Check up to 100 GitHub bounty links in one query, including selected Jobbi feed rows. Flag closed or archived work and review existing assignments. Free, no wallet. No claims or payments. |
+| [github/gh-aw](https://github.com/github/gh-aw) | 5.9k | 2026-12-28 | GitHub Agentic Workflows |
+| [conao3/gh-lookout](https://github.com/conao3/gh-lookout) | 1 | 2026-12-28 | Receive GitHub webhooks once and wake waiting agents over WebSocket |
+| [dsoftwareinc/gh-actions-manager](https://github.com/dsoftwareinc/gh-actions-manager) | 13 | 2026-12-27 | Debug GitHub Actions failures in your terminal: runs, jobs and step-by-step logs. Approve deployments, get artifacts, update outdated actions. A gh extension. |
+| [leereilly/gh-yule-log](https://github.com/leereilly/gh-yule-log) | 340 | 2026-12-27 | A Yule log extension for GitHub CLI.  ̶Y̶u̶l̶e̶ You'll love it! 🪵 🔥 |
+| [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | 847 | 2026-12-27 | A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab. |
 
 ---
 
@@ -58,16 +58,16 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12.9k | 2026-12-21 | A rich terminal UI for GitHub that doesn't break your flow. |
-| [github/gh-skyline](https://github.com/github/gh-skyline) | 1.4k | 2026-12-19 | A GitHub CLI extension to generate a 3D model of your GitHub contribution history |
-| [yusukebe/gh-markdown-preview](https://github.com/yusukebe/gh-markdown-preview) | 919 | 2026-12-19 | GitHub CLI extension to preview Markdown looks like GitHub. |
-| [jrnxf/gh-eco](https://github.com/jrnxf/gh-eco) | 485 | 2026-12-14 | 🦎 gh cli extension to explore the ecosystem |
-| [Link-/gh-token](https://github.com/Link-/gh-token) | 432 | 2026-12-20 | Manage installation access tokens for GitHub apps from your terminal 💻 |
+| [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) | 12.9k | 2026-12-27 | A rich terminal UI for GitHub that doesn't break your flow. |
+| [github/gh-skyline](https://github.com/github/gh-skyline) | 1.4k | 2026-12-26 | A GitHub CLI extension to generate a 3D model of your GitHub contribution history |
+| [yusukebe/gh-markdown-preview](https://github.com/yusukebe/gh-markdown-preview) | 922 | 2026-12-26 | GitHub CLI extension to preview Markdown looks like GitHub. |
+| [jrnxf/gh-eco](https://github.com/jrnxf/gh-eco) | 486 | 2026-12-26 | 🦎 gh cli extension to explore the ecosystem |
+| [Link-/gh-token](https://github.com/Link-/gh-token) | 434 | 2026-12-27 | Manage installation access tokens for GitHub apps from your terminal 💻 |
 | [mislav/gh-branch](https://github.com/mislav/gh-branch) | 275 | 2026-12-16 | GitHub CLI extension for fuzzy finding, quickly switching between and deleting branches. |
 | [vilmibm/gh-screensaver](https://github.com/vilmibm/gh-screensaver) | 215 | 2026-12-16 | full terminal animations |
-| [agynio/gh-pr-review](https://github.com/agynio/gh-pr-review) | 201 | 2026-12-12 | GitHub CLI extension that adds full inline PR review comment support — view, navigate, reply to, and resolve review threads directly from the terminal. LLM-ready and ideal for automated PR review agents. |
+| [agynio/gh-pr-review](https://github.com/agynio/gh-pr-review) | 202 | 2026-12-28 | GitHub CLI extension that adds full inline PR review comment support — view, navigate, reply to, and resolve review threads directly from the terminal. LLM-ready and ideal for automated PR review agents. |
 | [kawarimidoll/gh-graph](https://github.com/kawarimidoll/gh-graph) | 143 | 2026-10-24 | GitHub contribution graph in your terminal |
-| [thiagokokada/gh-gfm-preview](https://github.com/thiagokokada/gh-gfm-preview) | 134 | 2026-12-07 | A standalone/GitHub CLI extension to preview GitHub Flavored Markdown, even offline. |
+| [thiagokokada/gh-gfm-preview](https://github.com/thiagokokada/gh-gfm-preview) | 135 | 2026-12-25 | A standalone/GitHub CLI extension to preview GitHub Flavored Markdown, even offline. |
 | [MintArchit/gh-contribs](https://github.com/MintArchit/gh-contribs) | 68 | 2026-08-27 | GitHub Contribution Graph CLI |
 | [mislav/gh-contrib](https://github.com/mislav/gh-contrib) | 55 | 2026-06-18 | GitHub CLI extension to render your contribution graph in the terminal |
 | [sayanarijit/gh-xplr](https://github.com/sayanarijit/gh-xplr) | 55 | 2026-10-12 | Explore GitHub repos using xplr via GitHub CLI |
@@ -83,18 +83,18 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [seachicken/gh-poi](https://github.com/seachicken/gh-poi) | 1.0k | 2026-12-18 | ✨ Safely clean up your local branches |
-| [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | 821 | 2026-12-20 | A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab. |
-| [mona-actions/gh-repo-stats](https://github.com/mona-actions/gh-repo-stats) | 467 | 2026-12-18 | GH CLI extension to pull statistics on repository metadata used in GitHub migrations |
-| [gennaro-tedesco/gh-s](https://github.com/gennaro-tedesco/gh-s) | 421 | 2026-12-16 | 🔎 search github repositories interactively |
+| [seachicken/gh-poi](https://github.com/seachicken/gh-poi) | 1.0k | 2026-12-26 | ✨ Safely clean up your local branches |
+| [GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | 847 | 2026-12-27 | A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab. |
+| [mona-actions/gh-repo-stats](https://github.com/mona-actions/gh-repo-stats) | 467 | 2026-12-26 | GH CLI extension to pull statistics on repository metadata used in GitHub migrations |
+| [gennaro-tedesco/gh-s](https://github.com/gennaro-tedesco/gh-s) | 423 | 2026-12-26 | 🔎 search github repositories interactively |
 | [k1LoW/gh-grep](https://github.com/k1LoW/gh-grep) | 240 | 2026-10-15 | :octocat: Print lines matching a pattern in repositories using GitHub API |
 | [davidraviv/gh-clean-branches](https://github.com/davidraviv/gh-clean-branches) | 191 | 2026-11-09 | Safely deletes local branches with no upstream and no un-pushed commits |
 | [korosuke613/gh-user-stars](https://github.com/korosuke613/gh-user-stars) | 187 | 2026-11-05 | Displays an interactive and searchable list of your GitHub starred repositories |
-| [matt-bartel/gh-clone-org](https://github.com/matt-bartel/gh-clone-org) | 152 | 2026-11-10 | A github-cli extension script to clone all repositories in an organization, optionally filtering by topic. |
+| [matt-bartel/gh-clone-org](https://github.com/matt-bartel/gh-clone-org) | 152 | 2026-12-23 | A github-cli extension script to clone all repositories in an organization, optionally filtering by topic. |
 | [sgoedecke/gh-standup](https://github.com/sgoedecke/gh-standup) | 119 | 2026-12-15 | A GitHub CLI extension for generating an AI-assisted standup report |
 | [emmanuel-ferdman/gh-gonest](https://github.com/emmanuel-ferdman/gh-gonest) | 119 | 2026-10-13 | :octocat: GitHub CLI extension that automatically detects and removes ghost notifications from banned/deleted repos |
 | [mislav/gh-cp](https://github.com/mislav/gh-cp) | 111 | 2026-08-26 | GitHub CLI extension to copy a file from a GitHub repository locally without cloning the repository. |
-| [InditexTech/gh-sherpa](https://github.com/InditexTech/gh-sherpa) | 100 | 2026-11-29 | Streamline branch and pull request creation for Jira or GitHub issues from command line |
+| [InditexTech/gh-sherpa](https://github.com/InditexTech/gh-sherpa) | 100 | 2026-12-22 | Streamline branch and pull request creation for Jira or GitHub issues from command line |
 | [leereilly/gh-dungeons](https://github.com/leereilly/gh-dungeons) | 90 | 2026-11-28 | A GitHub CLI extension roguelike dungeon crawler that turns your codebase into a playable game. Procedurally generated, deterministic dungeons are unique to each repository and SHA. |
 | [gitkraken/gh-gk](https://github.com/gitkraken/gh-gk) | 76 | 2026-10-09 | Master multi-repo workflows, synchronize on PRs & Issues, and integrate seamlessly with GitKraken Client & GitLens for VS Code for instant Git visualization. |
 | [GitHubSecurityLab/gh-mrva](https://github.com/GitHubSecurityLab/gh-mrva) | 69 | 2026-12-09 | Run CodeQL queries at scale using Multi-Repository Variant Analysis (MRVA) |
@@ -108,12 +108,12 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [github/gh-stack](https://github.com/github/gh-stack) | 1.8k | 2026-12-20 | GitHub Stacked PRs |
-| [drogers0/gh-image](https://github.com/drogers0/gh-image) | 287 | 2026-12-16 | A gh CLI extension that uploads attachments to GitHub from the command line |
+| [github/gh-stack](https://github.com/github/gh-stack) | 1.8k | 2026-12-27 | GitHub Stacked PRs |
+| [drogers0/gh-image](https://github.com/drogers0/gh-image) | 288 | 2026-12-22 | A gh CLI extension that uploads attachments to GitHub from the command line |
 | [KOBA789/gh-sql](https://github.com/KOBA789/gh-sql) | 132 | 2026-11-15 | Query GitHub Projects with SQL |
 | [gennaro-tedesco/gh-i](https://github.com/gennaro-tedesco/gh-i) | 77 | 2026-12-16 | 🔎 search your github issues interactively  |
 | [hectcastro/gh-metrics](https://github.com/hectcastro/gh-metrics) | 64 | 2026-11-11 | A GitHub CLI extension that provides summary pull request metrics. |
-| [shuymn/gh-mcp](https://github.com/shuymn/gh-mcp) | 54 | 2026-11-04 | A GitHub CLI extension that seamlessly runs the github-mcp-server using your existing gh authentication. Eliminates manual PAT setup by automatically retrieving GitHub credentials and launching the MCP server with proper authentication. |
+| [shuymn/gh-mcp](https://github.com/shuymn/gh-mcp) | 55 | 2026-12-21 | A GitHub CLI extension that seamlessly runs the github-mcp-server using your existing gh authentication. Eliminates manual PAT setup by automatically retrieving GitHub credentials and launching the MCP server with proper authentication. |
 | [maximousblk/gh-fire](https://github.com/maximousblk/gh-fire) | 48 | 2026-06-18 | 🔥 Save Your Code in an Emergency |
 | [k1LoW/gh-triage](https://github.com/k1LoW/gh-triage) | 37 | 2026-09-28 | `gh-triage` is a tool that helps you manage and triage GitHub issues and pull requests through unread notifications. |
 | [github/gh-es](https://github.com/github/gh-es) | 36 | 2026-12-13 | GitHub's official command line tool for Enterprise Server |
@@ -133,10 +133,10 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [github/gh-aw](https://github.com/github/gh-aw) | 5.9k | 2026-12-20 | GitHub Agentic Workflows |
-| [basecamp/gh-signoff](https://github.com/basecamp/gh-signoff) | 2.2k | 2026-12-20 | Local CI. Sign off on your own work. |
-| [github/gh-actions-importer](https://github.com/github/gh-actions-importer) | 1.2k | 2026-12-13 | GitHub Actions Importer helps you plan and automate the migration of Azure DevOps, Bamboo, Bitbucket, CircleCI, GitLab, Jenkins, and Travis CI pipelines to GitHub Actions. |
-| [github/gh-actions-lock](https://github.com/github/gh-actions-lock) | 449 | 2026-12-20 | A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit. |
+| [github/gh-aw](https://github.com/github/gh-aw) | 5.9k | 2026-12-28 | GitHub Agentic Workflows |
+| [basecamp/gh-signoff](https://github.com/basecamp/gh-signoff) | 2.2k | 2026-12-28 | Local CI. Sign off on your own work. |
+| [github/gh-actions-importer](https://github.com/github/gh-actions-importer) | 1.2k | 2026-12-28 | GitHub Actions Importer helps you plan and automate the migration of Azure DevOps, Bamboo, Bitbucket, CircleCI, GitLab, Jenkins, and Travis CI pipelines to GitHub Actions. |
+| [github/gh-actions-lock](https://github.com/github/gh-actions-lock) | 454 | 2026-12-25 | A gh CLI extension that generates and verifies the GitHub Actions dependency lockfile, pinning every action your workflows use to an exact commit. |
 | [redraw/gh-install](https://github.com/redraw/gh-install) | 229 | 2026-12-03 | install GitHub release binaries from the CLI interactively |
 | [nektos/gh-act](https://github.com/nektos/gh-act) | 118 | 2026-12-15 | GitHub CLI Extension to run GitHub actions locally using nektos/act |
 | [fchimpan/gh-workflow-stats](https://github.com/fchimpan/gh-workflow-stats) | 115 | 2026-12-13 | A GitHub CLI extension to calculate the success rate and execution time of workflows and jobs. |
@@ -145,20 +145,20 @@
 | [k1LoW/gh-setup](https://github.com/k1LoW/gh-setup) | 29 | 2026-11-30 | :octocat: Setup asset of Github releases. |
 | [amenocal/gh-pin-actions](https://github.com/amenocal/gh-pin-actions) | 29 | 2026-12-12 | GitHub Extension to pin actions based on their version |
 | [k1LoW/gh-share](https://github.com/k1LoW/gh-share) | 26 | 2026-11-20 | gh-share is a GitHub CLI ( gh ) extension for sharing a single HTML file or other files and directories using GitHub Actions artifacts. |
+| [codiform/gh-actions-usage](https://github.com/codiform/gh-actions-usage) | 26 | 2026-12-21 | GitHub CLI Extension to display Github Actions Usage. Go version of gh-actuse. |
 | [geoffreywiseman/gh-actuse](https://github.com/geoffreywiseman/gh-actuse) | 25 | 2026-06-18 | GitHub CLI Extension to display Github Actions Usage |
-| [codiform/gh-actions-usage](https://github.com/codiform/gh-actions-usage) | 25 | 2026-11-12 | GitHub CLI Extension to display Github Actions Usage. Go version of gh-actuse. |
 | [cschleiden/gh-actionlint](https://github.com/cschleiden/gh-actionlint) | 22 | 2026-06-18 | Lint your GitHub actions workflows |
 | [swfz/gh-annotations](https://github.com/swfz/gh-annotations) | 17 | 2026-11-08 | list of annotations from the recently executed Workflow |
 | [VildMedPap/gh-orgstats](https://github.com/VildMedPap/gh-orgstats) | 17 | 2026-06-18 | Organisation specific extension for gh cli to retrieve different statistics |
 | [andyfeller/gh-artifact-purge](https://github.com/andyfeller/gh-artifact-purge) | 16 | 2026-06-18 | GitHub CLI extension to list and delete GitHub Actions artifacts based on new retention policy |
 | [schustafa/gh-pairing-with](https://github.com/schustafa/gh-pairing-with) | 15 | 2026-06-18 | 👩‍💻👨‍💻 gh CLI extension for generating a co-authored-by: string |
-| [cappyzawa/gh-ghq-cd](https://github.com/cappyzawa/gh-ghq-cd) | 14 | 2026-12-18 | A gh extention for exploring the `ghq list` |
+| [cappyzawa/gh-ghq-cd](https://github.com/cappyzawa/gh-ghq-cd) | 13 | 2026-12-21 | A gh extention for exploring the `ghq list` |
 
 ### Productivity / Workflow
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [meiji163/gh-notify](https://github.com/meiji163/gh-notify) | 354 | 2026-12-14 | GitHub CLI extension to display GitHub notifications |
+| [meiji163/gh-notify](https://github.com/meiji163/gh-notify) | 355 | 2026-12-26 | GitHub CLI extension to display GitHub notifications |
 | [valeriobelli/gh-milestone](https://github.com/valeriobelli/gh-milestone) | 85 | 2026-11-04 | GitHub CLI extension for managing Milestones |
 | [heaths/gh-label](https://github.com/heaths/gh-label) | 67 | 2026-10-22 | GitHub CLI extension for label management |
 | [nobe4/gh-not](https://github.com/nobe4/gh-not) | 37 | 2026-10-22 | GitHub rule-based notifications management |
@@ -170,6 +170,7 @@
 | [soundmonster/gh-flush](https://github.com/soundmonster/gh-flush) | 3 | 2026-10-08 | GitHub CLI extension to aggressively clear out notifications |
 | [tnagatomi/gh-fuda](https://github.com/tnagatomi/gh-fuda) | 2 | 2026-09-22 | gh-fuda is a gh extension which extends label manipulations |
 | [srz-zumix/gh-label-kit](https://github.com/srz-zumix/gh-label-kit) | 0 | 2026-11-04 | gh extension of github label api |
+| [mortenscheel/gh-purge-notifications](https://github.com/mortenscheel/gh-purge-notifications) | 0 | 2026-02-02 |  |
 
 ### Search & Discovery
 
@@ -186,10 +187,10 @@
 | [int128/gh-graphql-explorer](https://github.com/int128/gh-graphql-explorer) | 2 | 2026-10-30 | GraphiQL explorer for GitHub GraphQL API on localhost |
 | [mszostok/gh-discover](https://github.com/mszostok/gh-discover) | 2 | 2024-04-16 | GitHub extension for discovering various statistics |
 | [kumak1/gh-dependabot-alerts](https://github.com/kumak1/gh-dependabot-alerts) | 2 | 2024-12-28 | show dependabot alerts list |
+| [jef/gh-vanity](https://github.com/jef/gh-vanity) | 2 | 2024-04-02 | 🤩 Find and filter stargazers based on the company they work for |
+| [eggplants/gh-starlist](https://github.com/eggplants/gh-starlist) | 2 | 2026-12-26 | A GitHub CLI extension for GitHub Star List |
 | [devanshutanna/gh-list-commits](https://github.com/devanshutanna/gh-list-commits) | 2 | 2022-05-12 |  |
 | [yanskun/gh-langs](https://github.com/yanskun/gh-langs) | 2 | 2025-11-12 | Get a list of languages ​​used by the target account. GitHub CLI Extensions |
-| [jef/gh-vanity](https://github.com/jef/gh-vanity) | 2 | 2024-04-02 | 🤩 Find and filter stargazers based on the company they work for |
-| [eggplants/gh-starlist](https://github.com/eggplants/gh-starlist) | 1 | 2026-11-02 | A GitHub CLI extension for GitHub Star List |
 | [gh-cli-for-education/gh-accepted](https://github.com/gh-cli-for-education/gh-accepted) | 0 | 2024-01-31 | gh extension to list the students that have accepted a GH Classroom assignment |
 | [therzka/gh-maxbeizer](https://github.com/therzka/gh-maxbeizer) | 0 | 2026-07-28 | gh CLI extension that lists and installs the extensions authored by maxbeizer |
 
@@ -197,12 +198,12 @@
 
 | Extension | Stars | Updated | Description |
 |-----------|-------|---------|-------------|
-| [github/gh-gei](https://github.com/github/gh-gei) | 492 | 2026-12-16 | Migration CLI for GitHub to GitHub migrations |
-| [gennaro-tedesco/gh-f](https://github.com/gennaro-tedesco/gh-f) | 401 | 2026-12-16 | 🔎 the ultimate compact fzf gh extension |
-| [leereilly/gh-yule-log](https://github.com/leereilly/gh-yule-log) | 313 | 2026-12-19 | A Yule log extension for GitHub CLI.  ̶Y̶u̶l̶e̶ You'll love it! 🪵 🔥 |
+| [github/gh-gei](https://github.com/github/gh-gei) | 493 | 2026-12-26 | Migration CLI for GitHub to GitHub migrations |
+| [gennaro-tedesco/gh-f](https://github.com/gennaro-tedesco/gh-f) | 403 | 2026-12-26 | 🔎 the ultimate compact fzf gh extension |
+| [leereilly/gh-yule-log](https://github.com/leereilly/gh-yule-log) | 340 | 2026-12-27 | A Yule log extension for GitHub CLI.  ̶Y̶u̶l̶e̶ You'll love it! 🪵 🔥 |
 | [advanced-security/gh-sbom](https://github.com/advanced-security/gh-sbom) | 208 | 2026-12-20 | Generate SBOMs with gh CLI |
 | [rneatherway/gh-slack](https://github.com/rneatherway/gh-slack) | 183 | 2026-11-02 | Utility for archiving a slack conversation as markdown |
-| [babarot/gh-infra](https://github.com/babarot/gh-infra) | 170 | 2026-12-19 | Declarative GitHub infrastructure management via YAML |
+| [babarot/gh-infra](https://github.com/babarot/gh-infra) | 172 | 2026-12-27 | Declarative GitHub infrastructure management via YAML |
 | [chelnak/gh-changelog](https://github.com/chelnak/gh-changelog) | 129 | 2026-07-30 | A gh cli extension that will make your changelogs ✨ |
 | [mattn/gh-ost](https://github.com/mattn/gh-ost) | 91 | 2026-06-18 | gh extension to meet ghost. |
 | [yuler/gh-download](https://github.com/yuler/gh-download) | 87 | 2026-12-02 | [GitHub CLI] extension for download folders/files |
@@ -210,13 +211,13 @@
 | [HaywardMorihara/gh-tidy](https://github.com/HaywardMorihara/gh-tidy) | 64 | 2026-12-05 | Github CLI extension for cleaning up your Git workspace to get ready for the day! |
 | [andyfeller/gh-montage](https://github.com/andyfeller/gh-montage) | 59 | 2026-10-24 | GitHub CLI extension to generate montage from GitHub user avatars |
 | [GitHubSecurityLab/gh-qldb](https://github.com/GitHubSecurityLab/gh-qldb) | 51 | 2026-08-10 | CodeQL database manager |
-| [github/gh-codeql](https://github.com/github/gh-codeql) | 49 | 2026-12-18 | GitHub CLI extension for working with CodeQL |
+| [github/gh-codeql](https://github.com/github/gh-codeql) | 50 | 2026-12-24 | GitHub CLI extension for working with CodeQL |
 | [cli/gh-webhook](https://github.com/cli/gh-webhook) | 48 | 2026-12-19 |  |
 | [despreston/gh-worktree](https://github.com/despreston/gh-worktree) | 45 | 2026-06-18 | Worktrees and Github |
 | [sudosubin/gh-attach](https://github.com/sudosubin/gh-attach) | 45 | 2026-11-12 | A GitHub CLI extension that uploads files to GitHub attachments. |
 | [andyfeller/gh-ssh-allowed-signers](https://github.com/andyfeller/gh-ssh-allowed-signers) | 32 | 2026-06-23 | GitHub CLI extension to generate SSH allowed signers file for SSH signing |
 | [advanced-security/gh-code-scanning](https://github.com/advanced-security/gh-code-scanning) | 29 | 2026-07-15 | A GitHub CLI extension for GitHub Code-Scanning! |
-| [him0/gh-sync](https://github.com/him0/gh-sync) | 25 | 2026-12-17 |  |
+| [github/gh-ado2gh](https://github.com/github/gh-ado2gh) | 25 | 2026-12-13 | Migration CLI for Azure DevOps to GitHub migrations |
 
 ---
 
